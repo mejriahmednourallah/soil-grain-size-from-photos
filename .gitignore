@@ -1,0 +1,21 @@
+# bulk inputs and derived data - not source
+*.zip
+cache/
+Test_All_Photos/
+Training-All_Photos_updated/
+public/
+publish/
+archive/
+nb/
+probe/
+*.h5
+*.pdf
+
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# logs and scratch
+*.log
+report_preview.png
